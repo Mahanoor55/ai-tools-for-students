@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+>
+
+  <url>
+    <loc>https://your-domain.com/</loc>
+  </url>
+
+  <url>
+    <loc>https://your-domain.com/tools</loc>
+  </url>
+
+  <url>
+    <loc>https://your-domain.com/resources</loc>
+  </url>
+
+  <url>
+    <loc>https://your-domain.com/categories</loc>
+  </url>
+
+  <url>
+    <loc>https://your-domain.com/about</loc>
+  </url>
+
+  <url>
+    <loc>https://your-domain.com/resources/ai-basics</loc>
+  </url>
+
+  <url>
+    <loc>https://your-domain.com/resources/ai-for-students</loc>
+  </url>
+
+  <url>
+    <loc>https://your-domain.com/resources/ai-productivity</loc>
+  </url>
+
+  <url>
+    <loc>https://your-domain.com/resources/ai-coding</loc>
+  </url>
+
+  <url>
+    <loc>https://your-domain.com/resources/ai-writing</loc>
+  </url>
+
+  <url>
+    <loc>https://your-domain.com/resources/ai-design</loc>
+  </url>
+
+</urlset>
